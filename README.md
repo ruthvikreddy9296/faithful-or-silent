@@ -7,7 +7,7 @@ paper *"Faithful or Silent? Evaluating Retrieval Design and Abstention
 Behavior in Medical Retrieval-Augmented Generation"*
 (Sai Ruthvik Reddy Avuku, [ORCID 0009-0006-6282-6213](https://orcid.org/0009-0006-6282-6213)).
 Archived snapshot: [DOI 10.5281/zenodo.22238849](https://doi.org/10.5281/zenodo.22238849).
-arXiv link: **coming with the preprint**.
+Preprint: [arXiv:2612.28091](https://arxiv.org/abs/2612.28091) (cs.CL, cross-listed cs.IR).
 
 ## What this measures
 
@@ -76,4 +76,17 @@ hand-typed.
 
 ## Citation
 
-Citation entry will be added when the preprint is posted (arXiv, cs.CL).
+```bibtex
+@misc{avuku2026faithful,
+  author        = {Sai Ruthvik Reddy Avuku},
+  title         = {Faithful or Silent? Evaluating Retrieval Design and
+                   Abstention Behavior in Medical Retrieval-Augmented Generation},
+  year          = {2026},
+  eprint        = {2612.28091},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2612.28091},
+  note          = {Code and data: \url{https://github.com/ruthvikreddy9296/faithful-or-silent};
+                   artifact archive: \url{https://doi.org/10.5281/zenodo.22238849}},
+}
+```
